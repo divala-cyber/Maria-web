@@ -1,0 +1,39 @@
+  <!DOCTYPE html>
+  <html>
+    <head>
+    <title> Neon Carousel</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+      <div class="carousel-container">
+      <div class="glow"></div>
+      <div class="carousel">
+         <div class="item">DIVALA</div>
+         <div class="item">TO</div>
+         <div class="item">MARIA</div>
+         <div class="item">XMAS</div>
+         <div class="item">GIFT</div>
+      </div>
+      </div>
+
+      <script>
+      //Optinal: Pause animation on hover
+      const carousel = document
+      .querySelector('.carousel');
+
+      carousel.addEventListener(
+        'mouseenter',() => {
+        carousel.style.animationPlayState =
+          'play'
+        });
+
+        carousel.addEventListener(
+          'mouselleave' , () =>   {
+            carousel.style.animationPlayState =
+            'running';
+      });
+      </script>
+    </body>
+  </html>
+
